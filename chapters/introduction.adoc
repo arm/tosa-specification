@@ -657,7 +657,7 @@ M[0] to M[n-1] such that:
 This section assumes an operation acting on tensors named 'input', 'weight' and optionally 'bias'.
 Each output tensor element can be expressed as a dot product of elements between the 'input' and 'weight' tensors with optional bias addition.
 The dot product has length KS, the kernel size.
-If the operation does not specify a bias then 'bias' is taken to be zero in this section.
+If the operation does not specify a bias then 'bias' is taken to be zero with shape `[1]` in this section.
 If the dot product is of a block-scaled tensor, then 'input_scale' and 'weight_scale' are inputs to the dot product.
 
 Note: KS is defined for each relevant operator in the appendix section <<Floating-Point Operator Test Data>>.
