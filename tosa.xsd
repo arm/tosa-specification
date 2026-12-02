@@ -49,6 +49,7 @@
     <xs:enumeration value="EXT-MX-FP8E4M3FN"/>
     <xs:enumeration value="EXT-MX-FP8E5M2"/>
     <xs:enumeration value="EXT-MX-INT8"/>
+    <xs:enumeration value="EXT-MX-FP8UE5M3FN"/>
   </xs:restriction>
 </xs:simpleType>
 
@@ -85,6 +86,7 @@
     <xs:enumeration value="fp8e4m3fn_t"/>
     <xs:enumeration value="fp8e5m2_t"/>
     <xs:enumeration value="fp8ue8m0_t"/>
+    <xs:enumeration value="fp8ue5m3fn_t"/>
     <xs:enumeration value="fp6e3m2fn_t"/>
     <xs:enumeration value="fp6e2m3fn_t"/>
     <xs:enumeration value="fp4e2m1fn_t"/>
@@ -99,6 +101,11 @@
     <xs:enumeration value="bs32_fp8ue8m0_fp6e2m3fn_t"/>
     <xs:enumeration value="bs32_fp8ue8m0_fp4e2m1fn_t"/>
     <xs:enumeration value="bs32_fp8ue8m0_mxint8_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_fp8e4m3fn_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_fp8e5m2_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_fp6e3m2fn_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_fp6e2m3fn_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_fp4e2m1fn_t"/>
   </xs:restriction>
 </xs:simpleType>
 
@@ -192,6 +199,7 @@
 <xs:simpleType name="datatype-set-alias">
   <xs:restriction base="xs:string">
     <xs:enumeration value="bs32_fp8ue8m0_set_t"/>
+    <xs:enumeration value="bs32_fp8ue5m3fn_set_t"/>
   </xs:restriction>
 </xs:simpleType>
 

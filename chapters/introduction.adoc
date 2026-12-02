@@ -384,6 +384,17 @@ Signed zero must be supported.
 | 8-bit floating-point value defined by <<OCP-MX,OCP-MX>> with no sign bit, eight bits of exponent, and no mantissa bits. +
 The NaN encoding must be supported. +
 
+|fp8ue5m3fn_t
+| 0
+| +114688
+| 8-bit floating-point value, five exponent bits and three mantissa bits. +
+Only unsigned values allowed. +
+Exponent bias is 15. +
+Normal values must be supported. +
+Subnormal values must be supported. +
+NaN encodings must be supported (0xFF). +
+Positive zero must be supported.
+
 |fp16_t
 | -infinity
 | +infinity
@@ -467,6 +478,20 @@ The set of allowed block scaled data types is: +
 `bs32_fp8ue8m0_fp6e2m3fn_t`, +
 `bs32_fp8ue8m0_fp4e2m1fn_t`, +
 `bs32_fp8ue8m0_mxint8_t`.
+
+|bs32_fp8ue5m3fn_set_t
+|`block_scale_t<block_shape_t block_shape, scale_t, value_t>`
+|`BLOCK_SHAPE_32`
+|`fp8ue5m3fn_t`
+|`fp8e4m3fn_t`, `fp8e5m2_t`, `fp6e3m2fn_t`, `fp6e2m3fn_t`, `fp4e2m1fn_t`
+|A new data type is formed by instantiating the template with an allowed choice of `block_shape_t`, `scale_t`, and `value_t`. +
+The resulting data type is named `bs<block shape>_<scale type>_<value type>_t` where block shape indicates the size of innermost dimension(s), scale type is scale_t without the _t suffix, and value type is the value_t without the _t suffix. +
+The set of allowed block scaled data types is: +
+`bs32_fp8ue5m3fn_fp8e4m3fn_t`, +
+`bs32_fp8ue5m3fn_fp8e5m2_t`, +
+`bs32_fp8ue5m3fn_fp6e3m2fn_t`, +
+`bs32_fp8ue5m3fn_fp6e2m3fn_t`, +
+`bs32_fp8ue5m3fn_fp4e2m1fn_t`, +
 |===
 
 ==== Extension Data Type Mapping
@@ -501,6 +526,9 @@ extension set deduced for each data type.
 
 |fp8ue8m0_t
 |EXT-MX-COMMON
+
+|fp8ue5m3fn_t
+|EXT-MX-FP8UE5M3FN
 
 |fp4e2m1fn_t
 |EXT-MX-FP4E2M1FN
@@ -545,6 +573,26 @@ The following table lists the composite block-scaled data types derived from the
 |bs32_fp8ue8m0_mxint8_t
 |`block_scale_t<BLOCK_SHAPE_32, fp8ue8m0_t, mxint8_t>`
 |EXT-MX-COMMON and EXT-MX-INT8
+
+|bs32_fp8ue5m3fn_fp8e4m3fn_t
+|`block_scale_t<BLOCK_SHAPE_32, fp8ue5m3fn_t, fp8e4m3fn_t>`
+|EXT-MX-FP8UE5M3FN and EXT-MX-FP8E4M3FN
+
+|bs32_fp8ue5m3fn_fp8e5m2_t
+|`block_scale_t<BLOCK_SHAPE_32, fp8ue5m3fn_t, fp8e5m2_t>`
+|EXT-MX-FP8UE5M3FN and EXT-MX-FP8E5M2
+
+|bs32_fp8ue5m3fn_fp6e3m2fn_t
+|`block_scale_t<BLOCK_SHAPE_32, fp8ue5m3fn_t, fp6e3m2fn_t>`
+|EXT-MX-FP8UE5M3FN and EXT-MX-FP6E3M2FN
+
+|bs32_fp8ue5m3fn_fp6e2m3fn_t
+|`block_scale_t<BLOCK_SHAPE_32, fp8ue5m3fn_t, fp6e2m3fn_t>`
+|EXT-MX-FP8UE5M3FN and EXT-MX-FP6E2M3FN
+
+|bs32_fp8ue5m3fn_fp4e2m1fn_t
+|`block_scale_t<BLOCK_SHAPE_32, fp8ue5m3fn_t, fp4e2m1fn_t>`
+|EXT-MX-FP8UE5M3FN and EXT-MX-FP4E2M1FN
 |===
 
 === Compliance

@@ -75,6 +75,9 @@
     <profile_extension name="EXT-MX-COMMON" description="Base for MXFP microscaling formats" status="Experimental">
       <profile_supported>PRO-FP</profile_supported>
     </profile_extension>
+    <profile_extension name="EXT-MX-FP8UE5M3FN" description="Microscaling format FP8UE5M3FN" status="Experimental">
+      <profile_supported>PRO-FP</profile_supported>
+    </profile_extension>
     <profile_extension name="EXT-MX-FP4E2M1FN" description="Microscaling format FP4E2M1FN" status="Experimental">
       <profile_supported>PRO-FP</profile_supported>
     </profile_extension>
