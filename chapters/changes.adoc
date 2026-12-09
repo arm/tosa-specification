@@ -100,7 +100,7 @@
   is explicit.
 * Allow integer-to-floating-point `CAST` to round towards zero as well as to
   nearest, using an error bound of 1.0 ULP towards zero, allowing truncation.
-* Update `CAST` to allow 0.75 ULPs of error in the direction away from 0 when casting to 
+* Update `CAST` to allow 0.75 ULPs of error in the direction away from 0 when casting to
   floating-point types, allowing a higher-precision intermediate type to be used.
 
 ==== Fixes and clarifications
@@ -119,3 +119,17 @@
   `normal_min`.
 * Correct pseudocode syntax, helper calls and type references.
 * Correct `MUL` shift validation to recognize `i32_t` inputs.
+
+=== Changes to the TOSA specification between version 1.1 and version 1.2
+
+==== New features and modifications
+
+* Add the experimental EXT-MX-FP8UE5M3FN extension, defining a new data-type fp8ue5m3fn_t to be used in block-scaled tensors.
+
+==== Conformance updates
+
+* None
+
+==== Fixes and clarifications
+
+* None

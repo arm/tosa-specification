@@ -31,6 +31,7 @@ validation_term_mapping_profile = {
     "EXT-MX-FP8E5M2": "Extension::mx_fp8e5m2",
     "EXT-MX-INT8": "Extension::mx_int8",
     "EXT-CONTROLFLOW": "Extension::controlflow",
+    "EXT-MX-FP8UE5M3FN": "Extension::mx_fp8ue5m3fn",
 }
 
 validation_term_mapping_type = {
@@ -47,6 +48,7 @@ validation_term_mapping_type = {
     "fp8e4m3fn_t": "fp8e4m3fnT",
     "fp8e5m2_t": "fp8e5m2T",
     "fp8ue8m0_t": "fp8ue8m0T",
+    "fp8ue5m3fn_t": "fp8ue5m3fnT",
     "fp6e3m2fn_t": "fp6e3m2fnT",
     "fp6e2m3fn_t": "fp6e2m3fnT",
     "fp4e2m1fn_t": "fp4e2m1fnT",
@@ -57,6 +59,11 @@ validation_term_mapping_type = {
     "bs32_fp8ue8m0_fp6e2m3fn_t": "bs32_fp8ue8m0_fp6e2m3fnT",
     "bs32_fp8ue8m0_fp4e2m1fn_t": "bs32_fp8ue8m0_fp4e2m1fnT",
     "bs32_fp8ue8m0_mxint8_t": "bs32_fp8ue8m0_mxint8T",
+    "bs32_fp8ue5m3fn_fp8e4m3fn_t": "bs32_fp8ue5m3fn_fp8e4m3fnT",
+    "bs32_fp8ue5m3fn_fp8e5m2_t": "bs32_fp8ue5m3fn_fp8e5m2T",
+    "bs32_fp8ue5m3fn_fp6e3m2fn_t": "bs32_fp8ue5m3fn_fp6e3m2fnT",
+    "bs32_fp8ue5m3fn_fp6e2m3fn_t": "bs32_fp8ue5m3fn_fp6e2m3fnT",
+    "bs32_fp8ue5m3fn_fp4e2m1fn_t": "bs32_fp8ue5m3fn_fp4e2m1fnT",
 }
 
 

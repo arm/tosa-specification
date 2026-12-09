@@ -47,6 +47,8 @@ fp64_t normal_min<in_t>() {
     return 1/64.0;
   } else if (is_same<in_t,fp8ue8m0_t>()) {
     return exp2(-127);
+  } else if (is_same<in_t,fp8ue5m3fn_t>()) {
+    return exp2(-14);
   } else {
     ERROR_IF(true); // Unsupported type
     return 0.0;     // Placeholder after recording the error
@@ -74,6 +76,8 @@ fp64_t normal_max<in_t>() {
     return 1.0 + 63.0/64.0;
   } else if (is_same<in_t,fp8ue8m0_t>()) {
     return exp2(127);
+  } else if (is_same<in_t,fp8ue5m3fn_t>()) {
+    return exp2(17) - exp2(16 - 2);
   } else {
     ERROR_IF(true); // Unsupported type
     return 0.0;     // Placeholder after recording the error
@@ -83,6 +87,8 @@ fp64_t normal_max<in_t>() {
 fp64_t normal_lowest<in_t>() {
   if (is_same<in_t,mxint8_t>()) {
     return -2.0;
+  } else if (is_same<in_t,fp8ue5m3fn_t>()) {
+    return 0;
   } else {
     return -normal_max<in_t>();
   }
@@ -114,6 +120,8 @@ int normal_frac<in_t>() {
     return 0;
   } else if (is_same<in_t,fp8ue8m0_t>()) {
     return 0;
+  } else if (is_same<in_t,fp8ue5m3fn_t>()) {
+    return 3;
   } else {
     ERROR_IF(true); // Unsupported type
     return 0;       // Placeholder after recording the error
@@ -142,6 +150,8 @@ int exponent_bits<in_t>() {
     return 0;
   } else if (is_same<in_t, fp8ue8m0_t>()) {
     return 8;
+  } else if (is_same<in_t, fp8ue5m3fn_t>()) {
+    return 5;
   } else {
     ERROR_IF(true); // Unsupported type
     return 0;       // Placeholder after recording the error
@@ -169,6 +179,8 @@ int exponent_bias<in_t>() {
     return 6;
   } else if (is_same<in_t, fp8ue8m0_t>()) {
     return 127;
+  } else if (is_same<in_t, fp8ue5m3fn_t>()) {
+    return 15;
   } else {
     ERROR_IF(true); // Unsupported type
     return 0;       // Placeholder after recording the error

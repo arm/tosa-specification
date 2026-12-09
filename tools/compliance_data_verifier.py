@@ -128,6 +128,7 @@ profile_list = [
     "Extension::mx_fp8e5m2",
     "Extension::mx_int8",
     "Extension::controlflow",
+    "Extension::mx_fp8ue5m3fn",
 ]
 
 type_list = [
@@ -144,6 +145,7 @@ type_list = [
     "fp8e4m3fnT",
     "fp8e5m2T",
     "fp8ue8m0T",
+    "fp8ue5m3fnT",
     "fp6e3m2fnT",
     "fp6e2m3fnT",
     "fp4e2m1fnT",
@@ -154,6 +156,11 @@ type_list = [
     "bs32_fp8ue8m0_fp6e2m3fnT",
     "bs32_fp8ue8m0_fp4e2m1fnT",
     "bs32_fp8ue8m0_mxint8T",
+    "bs32_fp8ue5m3fn_fp8e4m3fnT",
+    "bs32_fp8ue5m3fn_fp8e5m2T",
+    "bs32_fp8ue5m3fn_fp6e3m2fnT",
+    "bs32_fp8ue5m3fn_fp6e2m3fnT",
+    "bs32_fp8ue5m3fn_fp4e2m1fnT",
 ]
 
 cond_list = [
